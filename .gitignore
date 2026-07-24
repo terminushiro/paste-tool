@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+.venv/
+venv/
+env/
+
+# Personal clipboard contents and attachments must never be committed.
+data/
+.paste_tray/
+state.json
+assets/
+
+Thumbs.db
